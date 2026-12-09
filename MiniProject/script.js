@@ -85,6 +85,6 @@ function calculateResult() {
     student.displayResult();
 }
 
-const student = {
-    calculateResult: calculateResult
-};
+// const student = {
+//     calculateResult: calculateResult
+// };
